@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            html{
+                background-color: mediumaquamarine
+            }
+            h1 {
+                color: salmon;
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            }
+body{
+    margin: 70px;
+    margin-left: 250px;
+    margin-right: 250px;
+    text-align: center;
+
+ background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+ position: relative;
+    padding: 20px;
+    border-radius: 20px;
+ background-color: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(5px); 
+}
+
+label {
+    display: inline-block;
+    width: 150px;
+    font-weight: bold;
+    color: #1a237e;
+    margin-bottom: 10px;
+}
+
+input[type=text], input[type=date], input[type=email], input[type=tel] {
+    width: 250px;
+    padding: 8px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+input[type=submit], input[type=reset] {
+    width: 120px;
+    padding: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 10px;
+    border: none;
+    margin: 10px;
+    cursor: pointer;
+}
+
+label {
+    display: inline-block;
+    width: 150px;
+    font-weight: bold;
+    color: navy;
+    margin-bottom: 10px;
+}
+
+input[type=text], input[type=date], input[type=email], input[type=tel] {
+    width: 250px;
+    padding: 8px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+input[type=submit], input[type=reset] {
+    width: 120px;
+    padding: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 10px;
+    border: none;
+    margin: 10px;
+    cursor: pointer;
+}
+
+}
+
+
+label{
+                font-weight: bold;
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                font-size:20px;
+                width:200px;
+                display: inline-block;
+                color: navy;
+            }
+            input[type=text], input[type=date], input[type=email], input[type=tel] {
+                background-color: rgba(255, 255, 255, 0.822);
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                text-align: center;
+                border: 0px;
+                border-radius: 15px;
+                font-size: 15px;
+                width: 200px;
+                padding: 8px;
+            }
+            input[type=submit], input[type=reset] {
+                background-color: rgb(255, 255, 255);
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                text-align: center;
+                border: 0px;
+                border-radius: 15px;
+                font-size: 30px;
+                width: 120px;
+                padding: 8px;
+                font-weight: bolder;
+            }
+        </style>
+        <title> registration form</title>
+        <h1> "REGISTRATION FORM" </h1>
+
+<div class="form-container">
+    <form action="action.php" onsubmit="return validate()" method="post" autocomplete="off">
+        <label>First Name:</label>
+        <input type="text" id="a" name="a" required><br>
+
+        <label>Last Name:</label>
+        <input type="text" id="b" name="b" required><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" id="c" name="c" required><br>
+
+        <label>Email ID:</label>
+        <input type="email" id="d" name="d" required><br>
+
+        <label>Mobile Number:</label>
+        <input type="tel" id="e" name="e" minlength="11" maxlength="11" required><br>
+
+        <input type="submit">
+        <input type="reset">
+    </form>
+</div>
+
+<script>
+function validate(){
+    let first = document.getElementById("a").value;
+    let last = document.getElementById("b").value;
+    let email = document.getElementById("d").value;
+    let mobile = document.getElementById("e").value;
+
+    if(!/^[A-Za-z\s]+$/.test(first)){ alert("Invalid First Name"); return false; }
+    if(!/^[A-Za-z\s]+$/.test(last)){ alert("Invalid Last Name"); return false; }
+    if(!email.includes(".")){ alert("Invalid Email"); return false; }
+    if(!/^[0-9]+$/.test(mobile)){ alert("Invalid Mobile Number"); return false; }
+
+    return true;
+}
+</script>
+
+    </body>
+</html>
